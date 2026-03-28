@@ -1,7 +1,12 @@
 package org.universidad.view.base;
 
 import javax.swing.*;
+import javax.swing.border.CompoundBorder;
+import javax.swing.border.EmptyBorder;
+import javax.swing.border.LineBorder;
 import java.awt.*;
+import java.awt.event.MouseAdapter;
+import java.awt.event.MouseEvent;
 import java.net.URL;
 
 public class ViewUtilities {
@@ -142,6 +147,34 @@ public class ViewUtilities {
         ));
         textField.setPreferredSize(new Dimension(220, 22));
         return  textField;
+    }
+
+    public static JButton createButton(String text) {
+        JButton btn = new JButton(text);
+
+        // Colores base
+        Color background = new Color(250, 100, 0); // #fa6400
+        Color textColor = Color.WHITE;
+
+        // Estilo
+        btn.setBackground(background);
+        btn.setForeground(textColor);
+        btn.setFocusPainted(false);
+        btn.setCursor(new Cursor(Cursor.HAND_CURSOR));
+
+        // Fuente (similar a system-ui)
+        btn.setFont(new Font("SansSerif", Font.BOLD, 16));
+
+        // Padding (aproximación)
+        btn.setBorder(new CompoundBorder(
+                new LineBorder(new Color(250, 100, 0)),
+                new EmptyBorder(12, 20, 12, 20)
+        ));
+        btn.setBorder(new EmptyBorder(12, 20, 12, 20));
+        btn.setContentAreaFilled(false);
+        btn.setOpaque(true);
+
+        return btn;
     }
 
 

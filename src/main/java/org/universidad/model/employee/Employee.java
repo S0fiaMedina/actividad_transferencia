@@ -1,5 +1,6 @@
 package org.universidad.model.employee;
 
+
 /**
  * Clase que representa a un empleado en la universidad.
  * Contiene información básica como nombre, identificación, edad, turno, posición y salario.
@@ -7,7 +8,7 @@ package org.universidad.model.employee;
 public class Employee {
 
     // Atributos de la clase Employee
-    private Long id;
+    private int id;
     private String name;
     private long identification;
     private int age;
@@ -22,17 +23,23 @@ public class Employee {
     public Employee() {}
 
     // getters y setters para cada atributo de la clase Employee
-    public Long getId() {return id;}
-    public void setId(Long id) {this.id = id;}
+    public int getId() {return id;}
+    public void setId(int id) {this.id = id;}
 
     public String getName() {return name;}
-    public void setName(String name) {this.name = name;}
+    public void setName(String name) {
+        this.name = name;
+    }
 
     public String getPosition() {return position;}
-    public void setPosition(String position) {this.position = position;}
+    public void setPosition(String position) {
+        this.position = position;
+    }
 
     public double getSalary() {return salary;}
-    public void setSalary(double salary) {this.salary = salary;}
+    public void setSalary(double salary) {
+        this.salary = salary;
+    }
 
     public long getIdentification() {return identification;}
     public void setIdentification(long identification) {this.identification = identification;}

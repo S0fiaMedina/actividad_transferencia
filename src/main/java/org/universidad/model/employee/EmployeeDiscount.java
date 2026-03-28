@@ -9,7 +9,10 @@ public class EmployeeDiscount {
     private double storeDiscount;
     private double recreationCenterDiscount;
 
-    public EmployeeDiscount() {}
+    public EmployeeDiscount(double storeDiscount, double recreationCenterDiscount) {
+        this.storeDiscount = storeDiscount;
+        this.recreationCenterDiscount = recreationCenterDiscount;
+    }
 
     public double getRecreationCenterDiscount() {return recreationCenterDiscount;}
     public void setRecreationCenterDiscount(double recreationCenterDiscount) {this.recreationCenterDiscount = recreationCenterDiscount;}

@@ -1,5 +1,9 @@
 package org.universidad.view.base.table;
 
+/**
+ * Interfaz que define las acciones a ejecutar al hacer clic en los botones de edición y eliminación en una tabla.
+ * Permite implementar la lógica específica para cada acción, facilitando la interacción con los registros de la tabla.
+ */
 public interface TableAction {
 
 

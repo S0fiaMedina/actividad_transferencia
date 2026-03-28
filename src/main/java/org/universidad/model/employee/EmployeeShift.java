@@ -1,5 +1,7 @@
 package org.universidad.model.employee;
 
+import org.universidad.exception.ValidationException;
+
 /**
  * Enum que representa los turnos de trabajo de los empleados.
  * Cada turno tiene un valor asociado que puede ser utilizado para cálculos o comparaciones.
@@ -18,7 +20,7 @@ public enum EmployeeShift {
      * Metodo estático que convierte una cadena de texto en un valor del enum EmployeeShift.
      * @param value La cadena de texto que representa el turno (por ejemplo, "DIURNO" o "NOCTURNO").
      * @return El valor correspondiente del enum EmployeeShift.
-     * @throws IllegalArgumentException Si la cadena no coincide con ningún turno válido.
+     * @throws ValidationException Si la cadena no coincide con ningún turno válido.
      */
     public static  EmployeeShift fromValue(String value) {
         for (EmployeeShift shift : EmployeeShift.values()) {
@@ -26,7 +28,7 @@ public enum EmployeeShift {
                 return shift;
             }
         }
-        throw new IllegalArgumentException("Turno no válido: " + value);
+        throw new ValidationException("Turno no válido: " + value);
     }
 
     // Constructor privado para inicializar el valor de cada turno

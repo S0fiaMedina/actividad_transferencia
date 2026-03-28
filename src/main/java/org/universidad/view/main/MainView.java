@@ -113,6 +113,8 @@ public class MainView {
 
     public void addToDesktopPane(JInternalFrame internalFrame) {
         desktopPane.add(internalFrame);
+        desktopPane.revalidate();
+        desktopPane.repaint();
     }
 
 
