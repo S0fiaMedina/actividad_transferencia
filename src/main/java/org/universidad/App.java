@@ -12,7 +12,18 @@ import org.universidad.view.product.ProductForm;
 import org.universidad.view.product.ProductReport;
 import org.universidad.view.product.ProductTable;
 
+/**
+ * Punto de entrada de la aplicación de gestión universitaria.
+ *
+ * <p>Inicializa vistas, las registra en el escritorio principal y enlaza
+ * sus respectivos controladores.</p>
+ */
 public class App {
+    /**
+     * Inicia la aplicación Swing.
+     *
+     * @param args argumentos de línea de comandos (no usados).
+     */
     public static void main(String[] args) {
         EmployeeTable employeeTable = new EmployeeTable();
         EmployeeForm employeeForm = new EmployeeForm();

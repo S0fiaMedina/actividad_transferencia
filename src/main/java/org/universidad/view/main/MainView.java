@@ -8,6 +8,12 @@ import java.awt.*;
 
 import static javax.swing.WindowConstants.EXIT_ON_CLOSE;
 
+/**
+ * Vista principal de la aplicación.
+ *
+ * <p>Contiene el encabezado, el menú principal y el escritorio donde se
+ * agregan las ventanas internas de cada módulo.</p>
+ */
 public class MainView {
 
     private JFrame frame;
@@ -15,6 +21,9 @@ public class MainView {
     private JMenuBar mainMenu;
 
 
+    /**
+     * Construye y muestra la ventana principal.
+     */
     public MainView() {
         // crear frame
         frame = new JFrame("Ventana principal ");
@@ -26,6 +35,9 @@ public class MainView {
         frame.setVisible(true);
     }
 
+    /**
+     * Crea y configura el {@link JDesktopPane} principal.
+     */
     public void createDesktopPane() {
         desktopPane = new JDesktopPane();
         desktopPane.setSize(800, 800);
@@ -111,6 +123,11 @@ public class MainView {
     }
 
 
+    /**
+     * Agrega una ventana interna al escritorio principal.
+     *
+     * @param internalFrame ventana interna a registrar.
+     */
     public void addToDesktopPane(JInternalFrame internalFrame) {
         desktopPane.add(internalFrame);
         desktopPane.revalidate();
@@ -118,6 +135,11 @@ public class MainView {
     }
 
 
+    /**
+     * Retorna la barra de menú principal para registrar listeners.
+     *
+     * @return barra de menú principal.
+     */
     public JMenuBar getMainMenu() {
         return mainMenu;
     }
