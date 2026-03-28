@@ -41,8 +41,6 @@ src/main/resources/images/
 - JDK 25 instalado (o ajustar `pom.xml` a tu version de Java)
 - Maven instalado y disponible en PATH (`mvn`)
 
-> Nota: en este entorno `mvn` no estaba disponible, por eso no se pudo ejecutar la compilacion desde terminal.
-
 ## Ejecutar el proyecto
 
 Desde la raiz del proyecto:
